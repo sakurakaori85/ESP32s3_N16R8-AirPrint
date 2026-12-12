@@ -260,7 +260,6 @@ static const bjl_model_id_t MODELS[BJL_MODEL_COUNT] = {
 // sends for them (tools/compare_gutenprint.py --model), untested on paper.
 CANON_PIXMA(canon_mg2500_driver, "canon-mg2500", "MG2500 series", 0x176d, BJL_MODEL_MG2400, true);
 CANON_PIXMA(canon_mg2400_driver, "canon-mg2400", "MG2400 series", 0x176c, BJL_MODEL_MG2400, true);
-CANON_PIXMA(canon_G1010_driver, "canon-G1010", "G1000 series", 0x183c, BJL_MODEL_E3100, true);
 CANON_PIXMA(canon_p200_driver, "canon-p200", "P200 series", 0, BJL_MODEL_MG2400, false);
 CANON_PIXMA(canon_mg2900_driver, "canon-mg2900", "MG2900 series", 0x1780, BJL_MODEL_MG2900, true);
 CANON_PIXMA(canon_mg3000_driver, "canon-mg3000", "MG3000 series", 0x180b, BJL_MODEL_MG2900, true);
@@ -269,9 +268,9 @@ CANON_PIXMA(canon_e460_driver, "canon-e460", "E460 series", 0x1788, BJL_MODEL_MG
 CANON_PIXMA(canon_ip2800_driver, "canon-ip2800", "iP2800 series", 0, BJL_MODEL_IP2800, false);
 CANON_PIXMA(canon_e3100_driver, "canon-e3100", "E3100 series", 0x1828, BJL_MODEL_E3100, true);
 CANON_PIXMA(canon_ts3100_driver, "canon-ts3100", "TS3100 series", 0x1827, BJL_MODEL_E3100, true);
+CANON_PIXMA(canon_g1010_driver, "canon-g1010", "G1010 series", 0x183c, BJL_MODEL_E3100, true);
 CANON_PIXMA(canon_mp230_driver, "canon-mp230", "MP230 series", 0x175f, BJL_MODEL_MP230, true);
 CANON_PIXMA(canon_ip2700_driver, "canon-ip2700", "iP2700 series", 0, BJL_MODEL_IP2700, false);
-CANON_PIXMA(canon_g1010_driver, "canon-g1010", "G1010 series", 0x183c, BJL_MODEL_IP2700, false);
 CANON_PIXMA(canon_mp250_driver, "canon-mp250", "MP250 series", 0x173a, BJL_MODEL_IP2700, true);
 CANON_PIXMA(canon_mp270_driver, "canon-mp270", "MP270 series", 0x173b, BJL_MODEL_IP2700, true);
 CANON_PIXMA(canon_mp280_driver, "canon-mp280", "MP280 series", 0x1746, BJL_MODEL_IP2700, true);

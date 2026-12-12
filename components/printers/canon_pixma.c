@@ -221,7 +221,7 @@ static const printer_paper_t PAPERS[] = {
 };
 
 static const bjl_model_id_t MODELS[BJL_MODEL_COUNT] = {
-    BJL_MODEL_MG2400, BJL_MODEL_MG2900, BJL_MODEL_IP2800, BJL_MODEL_E3100, BJL_MODEL_MP230, BJL_MODEL_IP2700,
+    BJL_MODEL_MG2400, BJL_MODEL_G1000, BJL_MODEL_MG2900, BJL_MODEL_IP2800, BJL_MODEL_E3100, BJL_MODEL_MP230, BJL_MODEL_IP2700,
 };
 
 // mdl: the IEEE 1284 MDL; pid: the USB product id (from SANE's pixma
@@ -260,7 +260,7 @@ static const bjl_model_id_t MODELS[BJL_MODEL_COUNT] = {
 // sends for them (tools/compare_gutenprint.py --model), untested on paper.
 CANON_PIXMA(canon_mg2500_driver, "canon-mg2500", "MG2500 series", 0x176d, BJL_MODEL_MG2400, true);
 CANON_PIXMA(canon_mg2400_driver, "canon-mg2400", "MG2400 series", 0x176c, BJL_MODEL_MG2400, true);
-CANON_PIXMA(canon_G1010_driver, "canon-G1010", "G10100 series", 0x183c, BJL_MODEL_G1010, true);
+CANON_PIXMA(canon_G1010_driver, "canon-G1010", "G1010 series", 0x183c, BJL_MODEL_G1000, true);
 CANON_PIXMA(canon_p200_driver, "canon-p200", "P200 series", 0, BJL_MODEL_MG2400, false);
 CANON_PIXMA(canon_mg2900_driver, "canon-mg2900", "MG2900 series", 0x1780, BJL_MODEL_MG2900, true);
 CANON_PIXMA(canon_mg3000_driver, "canon-mg3000", "MG3000 series", 0x180b, BJL_MODEL_MG2900, true);

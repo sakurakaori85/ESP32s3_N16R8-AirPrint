@@ -268,7 +268,7 @@ CANON_PIXMA(canon_e460_driver, "canon-e460", "E460 series", 0x1788, BJL_MODEL_MG
 CANON_PIXMA(canon_ip2800_driver, "canon-ip2800", "iP2800 series", 0, BJL_MODEL_IP2800, false);
 CANON_PIXMA(canon_e3100_driver, "canon-e3100", "E3100 series", 0x1828, BJL_MODEL_E3100, true);
 CANON_PIXMA(canon_ts3100_driver, "canon-ts3100", "TS3100 series", 0x1827, BJL_MODEL_E3100, true);
-CANON_PIXMA(canon_g1010_driver, "canon-g1010", "G1010 series", 0x183c, BJL_MODEL_IP2700, false);
+CANON_PIXMA(canon_g1010_driver, "canon-g1010", "G1010 series", 0x183c, BJL_MODEL_MG2400, false);
 CANON_PIXMA(canon_mp230_driver, "canon-mp230", "MP230 series", 0x175f, BJL_MODEL_MP230, true);
 CANON_PIXMA(canon_ip2700_driver, "canon-ip2700", "iP2700 series", 0, BJL_MODEL_IP2700, false);
 CANON_PIXMA(canon_mp250_driver, "canon-mp250", "MP250 series", 0x173a, BJL_MODEL_IP2700, true);
